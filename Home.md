@@ -1,0 +1,1 @@
+Welcome to the WRO-2025-Future-Engineers-Canada wiki. In here, all relevant documentation can be found for our robot. This includes thought processes, flowcharts, technical drawings, schematics, diagrams, and information required for duplicating our efforts.
