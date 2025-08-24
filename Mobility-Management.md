@@ -1,1 +1,27 @@
-To be completed.
+
+
+The robot and it's linkages/driveshafts are almost fully 3D printed, with only the differential gear being bought off the shelf. All of it's mechanical components were fully designed in IronCAD. This section provides an overview on the decisions regarding the robot's mobility and construction. To see a more in depth overview of the assembly, skip to the [Assembly Instructions](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/wiki/Mobility-Management#assembly-instructions) section on this page.
+
+## Mechanical Design
+
+For mobility, our vehicle uses a rear wheel drive along with front wheel steering. Keeping the steering wheelset separate from the driving wheelset reduces mechanical complexities and removes the need for universal joints in the drive shafts. The powered rear-wheels are connected to the motor via a ring and pinion differential that allows the individual wheel speeds to vary so long as their average is equal to the speed provided by the driving motor. This allows the vehicle to steer efficiently with minimum wheel slippage on the ground.
+
+|![Drivetrain Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/diagram_drivetrain.jpg)|
+|:--:|
+|*Figure 1: Diagram of the vehicle's drivetrain.*|
+
+## Vehicle Construction
+
+The chassis is fully 3D-printed, with files available in the [`hardware` directory](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/hardware) at the root of this repository. The front steering and rear driving are implemented as two separate assemblies which are built individually and then attached together via two beams, forming the structure. The Raspberry-Pi 4 is then screwed into the back and the custom PCB is attached on the 40-pin header. A plate supporting all of the regulators is screwed into the back, while breakout boards for the ToF sensors are attached into the side of the chassis through 20 mm M3 brass standoffs. The front ToF sensor is attached with a special 3D printed bracket that also holds the IMU/Gyroscope breakout. A rack in-between the Raspberry-Pi and the steering motor holds the 2 Ah lithium-ion batteries.
+
+|![Exploded View](https://placehold.co/600x400)|
+|:--:|
+|*Figure 2: Exploded view of the vehicle.*|
+
+## Assembly Instructions
+
+An exploded view of the vehicle has been provided for reference alongside with a BOM for all of the hardware components. Some parts in the BOM must be purchased, while others are linked to their respective STL files for 3D printing. ll 3D printed parts have been made in black Bambu Lab PLA. A BOM of the custom PCB is provided in a [CSV file](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/main/main.csv) inside the `pcb` directory. 
+
+|![Exploded View](https://placehold.co/600x400)|
+|:--:|
+|*Figure 2: Exploded view of the vehicle.*|
