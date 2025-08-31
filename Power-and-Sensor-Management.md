@@ -1,4 +1,10 @@
-To be completed.
+This section pertains to the electrical engineering aspects of our vehicle. Design choices such as power supplies, sensors, motor controllers and computing platforms are discussed. A general block diagram of the robot's electrical systems is provided below.
+
+
+
+## Power Supply
+
+
 
 ### I²C Peripheral Mapping
 
