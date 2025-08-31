@@ -4,11 +4,15 @@ The robot and it's linkages/driveshafts are almost fully 3D printed, with only t
 
 ## Mechanical Design
 
-For mobility, our vehicle uses a rear wheel drive along with front wheel steering. Keeping the steering wheelset separate from the driving wheelset reduces mechanical complexities and removes the need for universal joints in the drive shafts. The powered rear-wheels are connected to the motor via a ring and pinion differential that allows the individual wheel speeds to vary so long as their average is equal to the speed provided by the driving motor. This allows the vehicle to steer efficiently with minimum wheel slippage on the ground. All rotating shafts are connected to the frame through bell-bearings to minimise friction and wear.
+For mobility, our vehicle uses a rear wheel drive along with front wheel steering. Keeping the steering wheelset separate from the driving wheelset reduces mechanical complexities and removes the need for universal joints in the drive shafts. The powered rear-wheels are connected to the motor via a ring and pinion differential that allows the individual wheel speeds to vary so long as their average is equal to the speed provided by the driving motor. This allows the vehicle to steer efficiently with minimum wheel slippage on the ground. All rotating shafts are connected to the frame through ball-bearings to minimise friction and wear.
 
 |![Drivetrain Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/diagram_drivetrain.jpg)|
 |:--:|
 |*Figure 1: Diagram of the vehicle's drivetrain, as seen from the bottom.*|
+
+## Motors
+
+A brushed Mabuchi RK-370CA-15370 direct-current (DC) motor was chosen for the driving motor as it is easier to control than a brushless motor, requiring only a simple H-bridge circuit instead of a three-phase inverter. The motor's power is regulated through pulse-width modulation.
 
 ## Vehicle Construction
 
