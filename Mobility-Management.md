@@ -8,7 +8,7 @@ For mobility, our vehicle uses a rear wheel drive along with front wheel steerin
 
 |![Drivetrain Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/diagram_drivetrain.svg)|
 |:--:|
-|*Figure 1: Diagram of the vehicle's drivetrain, as seen from the bottom.*|
+|*Figure 1: Diagram of the vehicle's drivetrain, as seen from the bottom. For an exploded view of all the components, see the vehicle construction section below.*|
 
 ## Motors
 
