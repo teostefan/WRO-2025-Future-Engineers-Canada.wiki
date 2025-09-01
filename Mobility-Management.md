@@ -22,9 +22,9 @@ The chassis is fully 3D-printed, with files available in the [`hardware` directo
 |:--:|
 |*Figure 2: Exploded view of the vehicle.*|
 
-## Assembly Instructions
+## Assembly Instructions and BOMs
 
-An exploded view of the vehicle has been provided for reference alongside with a BOM for all of the hardware components. Some parts in the BOM must be purchased, while others are linked to their respective STL files for 3D printing. ll 3D printed parts have been made in black Bambu Lab PLA. A BOM for the custom PCB is provided in a [CSV file](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/main/main.csv) inside the `pcb` directory. 
+An exploded view of the vehicle has been provided for reference alongside with a BOM for all of the hardware components. Some parts in the BOM must be purchased, while others are linked to their respective STL files for 3D printing. All 3D printed parts have been made in black Bambu Lab PLA. A BOM for the custom PCBs are provided in [`pcb/main/main.csv`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/main/main.csv) and [`pcb/servo_regulator/servo_regulator.csv`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/servo_regulator/servo_regulator.csv). 
 
 |![Exploded View](https://placehold.co/600x400)|
 |:--:|
