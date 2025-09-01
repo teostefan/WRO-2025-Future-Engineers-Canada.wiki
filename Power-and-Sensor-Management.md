@@ -1,6 +1,8 @@
 This section pertains to the electrical engineering aspects of our vehicle. Design choices such as power supplies, sensors, motor controllers and computing platforms are discussed. A general block diagram of the robot's electrical systems is provided below.
 
-
+|![Drivetrain Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/diagram_wiring.svg)|
+|:--:|
+|*Figure 1: Diagram of the vehicle's electrical systems. Schematics regarding the custom Raspberry Pi Hat PCB and 5V converter for the servo are provided in the sections below.*|
 
 ## Power Supply
 
