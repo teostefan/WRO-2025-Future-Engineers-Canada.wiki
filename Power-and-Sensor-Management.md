@@ -14,11 +14,17 @@ The vehicle is powered by a 2Ah lithium-ion battery pack that feeds 7.4V nominal
 
 |![Drivetrain Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/schematic_servo_regulator.png)|
 |:--:|
-|*Figure 2: Schematic of the LM7805 5V regulator for the steering servo.*|
+|*Figure 2: Schematic of the LM7805 5V regulator for the steering servo. Production files for this board can be found in the [`pcb/servo_regulator`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/servo_regulator) directory.*|
 
 ## Sensor and Motor Management
 
+In addition to the camera for obstacle detection, as many sensors as possible have been installed on the robot to simplify the control algorithms and to avoid estimating data. For example, all four sides of the robot have optical Time-of-Flicght (ToF) distance sensors, allowing the vehicle not only to determine it's rectilinear position, but also to measure clearances precisely for manoeuvres such as parallel parking. In addition, a gyroscope has been installed which can measure absolute rotation angles of the robot.
 
+All sensors, except for the camera which is connected via USB, are interfaced via a common I²C bus. To prevent conflicts in between sensors which have the same addresses (the 4 ToF sensors), an I²C-controlled multiplexer is used for connecting the main bus to only one sensor at a time.
+
+Also on this main I²C bus is an ATTINY45 which is configured as a slave. It generates PWM signals that are then used to drive the DC driving motor via an H-bridge at varying speeds in forwards or reverse. The steering servomotor is separate and is controlled directly by the Raspberry Pi through PWM.
+
+In order to reduce the number of external components and keep the wiring relatively manageable, a custom Raspberry Pi "Hat" has been designed. It includes connectors for all of the individual peripherals and integrates the driving motor controller as well as the I²C multiplexer. The circuit board was designed in KiCAD and all relevant files can be found in the `pcb/main` directory. See Figure 3 at the end of this page for the main board's schematic, and the green inset in Figure 1 for the main board's block diagram.
 
 ### I²C Peripheral Mapping
 
@@ -37,3 +43,11 @@ The vehicle is powered by a 2Ah lithium-ion battery pack that feeds 7.4V nominal
 | -------------- | ----------- | ----------- | --------------- |
 | SG-5010        | Standard RC PWM-controlled servo for steering. | `GPIO13/PIN33/PWM1` | `software/esc` |
 | KANO Webcam    | Gooseneck USB Camera for computer vision.   | `USB` | `software/cv` |
+
+|![Drivetrain Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/schematic_servo_regulator.png)|
+|:--:|
+|*Figure 3: Schematic of the main board. Production files for this board can be found in the [`pcb/main`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/main) directory.*|
+
+## Bills of Materials
+
+A general Bill of Materials that includes the hardware components as well as the off-the shelf parts can be found on the [Mobility Management](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/wiki/Mobility-Management) page. If one desires to fabricate the main board and the servo regulator board, the component-level BOMs can be found in [`pcb/main/main.csv`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/main/main.csv) and [`pcb/servo_regulator/servo_regulator.csv`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/servo_regulator/servo_regulator.csv).
