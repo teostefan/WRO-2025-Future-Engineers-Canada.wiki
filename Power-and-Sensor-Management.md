@@ -44,7 +44,7 @@ In order to reduce the number of external components and keep the wiring relativ
 | SG-5010        | Standard RC PWM-controlled servo for steering. | `GPIO13/PIN33/PWM1` | `software/esc` |
 | KANO Webcam    | Gooseneck USB Camera for computer vision.   | `USB` | `software/cv` |
 
-|![Drivetrain Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/schematic_servo_regulator.png)|
+|![Drivetrain Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/schematic_main.png)|
 |:--:|
 |*Figure 3: Schematic of the main board. Production files for this board can be found in the [`pcb/main`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/main) directory.*|
 
