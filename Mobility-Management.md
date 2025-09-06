@@ -1,6 +1,6 @@
 
 
-The robot and it's linkages/driveshafts are almost fully 3D printed, with only the differential gear being bought off the shelf. All of it's mechanical components were fully designed in IronCAD. This section provides an overview on the decisions regarding the robot's mobility and construction. To see a more in depth overview of the assembly, skip to the [Assembly Instructions](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/wiki/Mobility-Management#assembly-instructions) section on this page.
+The robot and it's linkages/driveshafts are almost fully 3D printed, with only the differential gear being bought off the shelf. All of it's mechanical components were fully designed in IronCAD. This section provides an overview on the decisions regarding the robot's mobility and construction. To see a more in depth overview of the assembly, skip to the [Assembly Instructions](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/wiki/Mobility-Management#assembly-instructions-and-boms) section on this page.
 
 ## Mechanical Design
 
