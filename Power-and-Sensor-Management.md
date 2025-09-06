@@ -1,8 +1,12 @@
+|![Annotated Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/diagram_sensors.svg)|
+|:--:|
+|*Figure 1: Annotated diagram of the vehicle. Individual components are discussed in the subsequent sections.*|
+
 This section pertains to the electrical engineering aspects of our vehicle. Design choices such as computing platforms, power supplies, sensors and motor controllers are discussed. The majority of peripherals have been purchased as breakout boards, and a custom Raspberry-P "Hat" acts as a distribution box and motor controller. A general block diagram of the robot's electrical systems is provided below.
 
 |![Drivetrain Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/diagram_wiring.svg)|
 |:--:|
-|*Figure 1: Diagram of the vehicle's electrical systems. Schematics regarding the custom Raspberry Pi Hat PCB and 5V converter for the servo are provided in the sections below.*|
+|*Figure 2: Diagram of the vehicle's electrical systems. Schematics regarding the custom Raspberry Pi Hat PCB and 5V converter for the servo are provided in the sections below.*|
 
 ## Computing Platform
 
@@ -10,11 +14,11 @@ The main controller for the robot is a Raspberry Pi 4B Single Board Computer (SB
 
 ## Power Supply
 
-The vehicle is powered by a 2Ah lithium-ion battery pack that feeds 7.4V nominal into a 3.4A fixed 5V buck regulator and a variable 2A buck-boost regulator set to approximately 9V. The 5V regulator supplies the Raspberry Pi, while the 9V regulator supplies the driving motor. As the steering servo requires 5V only, the 9V from the motor power supply is stepped down to 5V via a simple LM7805 linear regulator circuit (see Figure 2). Although the 5V could have been supplied from the main 5V regulator, this would have been undesirable as any electrical noise caused by the servomotor could permeate to the Raspberry Pi and cause instabilities. For supplying the sensors which work at 3.3V, the internal regulator on the Raspberry Pi is used.
+The vehicle is powered by a 2Ah lithium-ion battery pack that feeds 7.4V nominal into a 3.4A fixed 5V buck regulator and a variable 2A buck-boost regulator set to approximately 9V. The 5V regulator supplies the Raspberry Pi, while the 9V regulator supplies the driving motor. As the steering servo requires 5V only, the 9V from the motor power supply is stepped down to 5V via a simple LM7805 linear regulator circuit (see Figure 3). Although the 5V could have been supplied from the main 5V regulator, this would have been undesirable as any electrical noise caused by the servomotor could permeate to the Raspberry Pi and cause instabilities. For supplying the sensors which work at 3.3V, the internal regulator on the Raspberry Pi is used.
 
 |![Drivetrain Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/schematic_servo_regulator.png)|
 |:--:|
-|*Figure 2: Schematic of the LM7805 5V regulator for the steering servo. Production files for this board can be found in the [`pcb/servo_regulator`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/servo_regulator) directory.*|
+|*Figure 3: Schematic of the LM7805 5V regulator for the steering servo. Production files for this board can be found in the [`pcb/servo_regulator`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/servo_regulator) directory.*|
 
 ## Sensor and Motor Management
 
@@ -24,7 +28,7 @@ All sensors, except for the camera which is connected via USB, are interfaced vi
 
 Also on this main I²C bus is an ATTINY45 which is configured as a slave. It generates PWM signals that are then used to drive the DC driving motor via an H-bridge at varying speeds in forwards or reverse. The steering servomotor is separate and is controlled directly by the Raspberry Pi through PWM.
 
-In order to reduce the number of external components and keep the wiring relatively manageable, a custom Raspberry Pi "Hat" has been designed. It includes connectors for all of the individual peripherals and integrates the driving motor controller as well as the I²C multiplexer. The circuit board was designed in KiCAD and all relevant files can be found in the `pcb/main` directory. See Figure 3 at the end of this page for the main board's schematic, and the green inset in Figure 1 for the main board's block diagram.
+In order to reduce the number of external components and keep the wiring relatively manageable, a custom Raspberry Pi "Hat" has been designed. It includes connectors for all of the individual peripherals and integrates the driving motor controller as well as the I²C multiplexer. The circuit board was designed in KiCAD and all relevant files can be found in the `pcb/main` directory. See Figure 4 at the end of this page for the main board's schematic, and the green inset in Figure 2 for the main board's block diagram.
 
 ### I²C Peripheral Mapping
 
@@ -46,7 +50,7 @@ In order to reduce the number of external components and keep the wiring relativ
 
 |![Drivetrain Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/schematic_main.png)|
 |:--:|
-|*Figure 3: Schematic of the main board. Production files for this board can be found in the [`pcb/main`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/main) directory.*|
+|*Figure 4: Schematic of the main board. Production files for this board can be found in the [`pcb/main`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/main) directory.*|
 
 ## Bills of Materials
 
