@@ -1,6 +1,6 @@
-|![Drivetrain Diagram](https://placehold.co/600x400)|
+|![Annotated Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/diagram_sensors.svg)|
 |:--:|
-|*Figure 1: Vehicle Photo.*|
+|*Figure 1: Annotated diagram of the vehicle. Individual components are discussed in the subsequent sections.*|
 
 The robot and it's linkages/driveshafts are almost fully 3D printed, with only the differential gear being bought off the shelf. All of it's mechanical components were fully designed in IronCAD. This section provides an overview on the decisions regarding the robot's mobility and construction. To see a more in depth overview of the assembly, skip to the [Assembly Instructions](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/wiki/Mobility-Management#assembly-instructions-and-boms) section on this page.
 
