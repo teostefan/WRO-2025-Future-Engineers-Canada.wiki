@@ -1,4 +1,6 @@
-
+|![Drivetrain Diagram](https://placehold.co/600x400)|
+|:--:|
+|*Figure 1: Vehicle Photo.*|
 
 The robot and it's linkages/driveshafts are almost fully 3D printed, with only the differential gear being bought off the shelf. All of it's mechanical components were fully designed in IronCAD. This section provides an overview on the decisions regarding the robot's mobility and construction. To see a more in depth overview of the assembly, skip to the [Assembly Instructions](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/wiki/Mobility-Management#assembly-instructions-and-boms) section on this page.
 
@@ -8,7 +10,7 @@ For mobility, our vehicle uses a rear wheel drive along with front wheel steerin
 
 |![Drivetrain Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/diagram_drivetrain.svg)|
 |:--:|
-|*Figure 1: Diagram of the vehicle's drivetrain, as seen from the bottom. For an exploded view of all the components, see the vehicle construction section below.*|
+|*Figure 2: Diagram of the vehicle's drivetrain, as seen from the bottom. For an exploded view of all the components, see the vehicle construction section below.*|
 
 ## Motors
 
@@ -18,9 +20,9 @@ A brushed Mabuchi RK-370CA-15370 direct-current (DC) motor was chosen for the dr
 
 The chassis is fully 3D-printed, with files available in the [`hardware` directory](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/hardware) at the root of this repository. The front steering and rear driving are implemented as two separate assemblies which are built individually and then attached together via two beams, forming the structure. The Raspberry-Pi 4 is then screwed into the back and the custom PCB is attached on the 40-pin header. A plate supporting all of the regulators is screwed into the back, while breakout boards for the ToF sensors are attached into the side of the chassis through 20 mm M3 brass standoffs. The front ToF sensor is attached with a special 3D printed bracket that also holds the IMU/Gyroscope breakout. A rack in-between the Raspberry-Pi and the steering motor holds the 2 Ah lithium-ion batteries.
 
-|![Exploded View](https://placehold.co/600x400)|
-|:--:|
-|*Figure 2: Exploded view of the vehicle.*|
+|![Exploded View](https://placehold.co/600x400)|![Exploded View](https://placehold.co/600x400)|![Exploded View](https://placehold.co/600x400)|
+|:--:|:--:|:--:|
+|*Figure 3A: Front view of the vehicle.*|*Figure 3B: Side view of the vehicle.*|*Figure 3C: Rear view of the vehicle.*|
 
 ## Assembly Instructions and BOMs
 
