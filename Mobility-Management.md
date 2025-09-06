@@ -20,7 +20,7 @@ A brushed Mabuchi RK-370CA-15370 direct-current (DC) motor was chosen for the dr
 
 The chassis is fully 3D-printed, with files available in the [`hardware` directory](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/hardware) at the root of this repository. The front steering and rear driving are implemented as two separate assemblies which are built individually and then attached together via two beams, forming the structure. The Raspberry-Pi 4 is then screwed into the back and the custom PCB is attached on the 40-pin header. A plate supporting all of the regulators is screwed into the back, while breakout boards for the ToF sensors are attached into the side of the chassis through 20 mm M3 brass standoffs. The front ToF sensor is attached with a special 3D printed bracket that also holds the IMU/Gyroscope breakout. A rack in-between the Raspberry-Pi and the steering motor holds the 2 Ah lithium-ion batteries.
 
-|![Exploded View](https://placehold.co/600x400)|![Exploded View](https://placehold.co/600x400)|![Exploded View](https://placehold.co/600x400)|
+|![Front View](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/robot_front.jpg)|![Side View](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/robot_side.jpg)|![Rear View](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/robot_rear.jpg)|
 |:--:|:--:|:--:|
 |*Figure 3A: Front view of the vehicle.*|*Figure 3B: Side view of the vehicle.*|*Figure 3C: Rear view of the vehicle.*|
 
