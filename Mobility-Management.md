@@ -24,8 +24,22 @@ The chassis is fully 3D-printed, with files available in the [`hardware` directo
 
 ## Assembly Instructions and BOMs
 
-An exploded view of the vehicle has been provided for reference alongside with a BOM for all of the hardware components. Some parts in the BOM must be purchased, while others are linked to their respective STL files for 3D printing. All 3D printed parts have been made in black Bambu Lab PLA. A BOM for the custom PCBs are provided in [`pcb/main/main.csv`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/main/main.csv) and [`pcb/servo_regulator/servo_regulator.csv`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/servo_regulator/servo_regulator.csv). 
+A detailed PDF assembly manual has been provided for reference alongside with a BOM for all of the hardware components. Some parts in the BOM must be purchased, while others are to be 3D printed. All 3D printed parts have been made in black Bambu Lab PLA. A seperate BOM for the two custom PCBs are provided in [`pcb/main/main.csv`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/main/main.csv) and [`pcb/servo_regulator/servo_regulator.csv`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/servo_regulator/servo_regulator.csv). 
 
-|![Exploded View](https://placehold.co/600x400)|
-|:--:|
-|*Figure 2: Exploded view of the vehicle.*|
+A preview of the BOM and assembly manual is provided below. For better viewing and to zoom-in, please download the [pdf](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/hardware/Assembly_Manual_and_BOM.pdf).
+
+![Assembly Manual and BOM Page 1](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/Assembly_Manual_and_BOM_page_previews/Assembly_Manual_and_BOM-1.jpg)
+
+![Assembly Manual and BOM Page 2](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/Assembly_Manual_and_BOM_page_previews/Assembly_Manual_and_BOM-2.jpg)
+
+![Assembly Manual and BOM Page 3](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/Assembly_Manual_and_BOM_page_previews/Assembly_Manual_and_BOM-3.jpg)
+
+![Assembly Manual and BOM Page 4](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/Assembly_Manual_and_BOM_page_previews/Assembly_Manual_and_BOM-4.jpg)
+
+![Assembly Manual and BOM Page 5](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/Assembly_Manual_and_BOM_page_previews/Assembly_Manual_and_BOM-5.jpg)
+
+![Assembly Manual and BOM Page 6](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/Assembly_Manual_and_BOM_page_previews/Assembly_Manual_and_BOM-6.jpg)
+
+![Assembly Manual and BOM Page 7](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/Assembly_Manual_and_BOM_page_previews/Assembly_Manual_and_BOM-7.jpg)
+
+![Assembly Manual and BOM Page 8](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/Assembly_Manual_and_BOM_page_previews/Assembly_Manual_and_BOM-8.jpg)
