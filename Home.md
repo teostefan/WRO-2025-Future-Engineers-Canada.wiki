@@ -14,9 +14,9 @@ The following pages provide pertinent information regarding the design process o
 
 ## Assembly Instructions
 
-In case one desires to duplicate our efforts, images and diagrams of the assembly process for our robot are provided:
+In case one desires to duplicate our efforts, diagrams of the assembly process for our robot are provided:
 
-[Assembly Instructions](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/wiki/Mobility-Management#assembly-instructions)
+[Assembly Instructions](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/wiki/Mobility-Management#assembly-instructions-and-boms)
 
 ## Team Information
 
