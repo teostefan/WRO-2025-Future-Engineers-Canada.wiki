@@ -1,6 +1,6 @@
 For autonomous obstacle avoidance capabilities, the vehicle uses Computer Vision (CV). All software in the vehicle has been written in C, and no premade CV library is used by our code (such as OpenCV). Everything has been written from scratch as a learning experience and to reduce bloat. More details regarding the robot's algorithms is provided below.
 
-### General Algorithm
+## General Algorithm
 
 The following flowchart showcases the robot's behaviour during an obstacle round:
 
@@ -12,7 +12,7 @@ graph TD;
     C-->D;
 ```
 
-### Computer Vision
+## Computer Vision
 
 In order to detect and avoid obstacles, the robot centres itself at the beginning of each straight section on the mat to determine the obstacles in it's path. It grabs a frame from the camera, and processes it to figure out the positioning and colour of the obstacles/signs.
 
@@ -26,7 +26,7 @@ FFMpeg is used as a wrapper for the V4L linux webcam driver to interface with th
 |:--:|
 |*Figure 2: A simple animation of the flood fill algorithm. Like coloured connected pixels are traversed to find the minimum and maximum values in x and y of the region. Animation credit: [Wikimedia Commons](https://en.wikipedia.org/wiki/File:Recursive_Flood_Fill_4_(aka).gif)*|
 
-### Obstacle Avoidance
+## Obstacle Avoidance
 
 Based on the above Computer Vision algorithm, there are four possible cases returned:
 
