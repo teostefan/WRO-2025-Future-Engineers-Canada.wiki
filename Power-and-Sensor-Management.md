@@ -63,3 +63,20 @@ In order to reduce the number of external components and keep the wiring relativ
 ## Bills of Materials
 
 A general Bill of Materials that includes the hardware components as well as the off-the shelf parts can be found on the [Mobility Management](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/wiki/Mobility-Management) page. If one desires to fabricate the main board and the servo regulator board, the component-level BOMs can be found in [`pcb/main/main.csv`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/main/main.csv) and [`pcb/servo_regulator/servo_regulator.csv`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/servo_regulator/servo_regulator.csv).
+
+## Issues faced regarding the sensors
+
+A recurring issue faced during the development of the robot was the instability of the VL53L0X laser time-of-flight sensors (ToF sensors). Despite the [datasheet](https://www.st.com/resource/en/datasheet/vl53l0x.pdf) stating that the performance of the sensor was independent from surface properties, we noticed a very large change in behaviour from when the robot was tested on a black mat versus a glossy white mat like the one used in during the competition. When the ground was highly reflective, the robot would randomly detect walls and behave erratically (see videos below). This was also corroborated by a [forum post](https://community.st.com/t5/imaging-sensors/vl53l0x-distance-reading-varies-with-reflectivity/td-p/226904) on the manufacturer's website.
+
+
+https://github.com/user-attachments/assets/d4aabfce-8ad7-4a68-8b8d-6be23073b4cf
+
+
+https://github.com/user-attachments/assets/641f2a84-3ea8-4779-814c-0cd47e98a4df
+
+
+The solution to this issue was to simply have the ToF sensors tilted upwards by 10 degrees with some special 3D printed washers. This most likely reduced any reflections of the floor from the ToF laser's scattering:
+
+|![Tilt Washers](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/image_tilt_washer_1.jpg)|![Tilt Washers](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/image_tilt_washer_2.jpg)|
+|:--:|:--:|
+|*Figure 7A: Tilt washers for the front ToF sensor.*|*Figure 7B: Tilt washers for the lateral ToF sensors.*|
