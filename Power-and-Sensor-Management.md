@@ -26,7 +26,7 @@ The vehicle is powered by a 2Ah lithium-ion battery pack that feeds 7.4V nominal
 
 ## Sensor and Motor Management
 
-In addition to the camera for obstacle detection, as many sensors as possible have been installed on the robot to simplify the control algorithms and to avoid estimating data. For example, all four sides of the robot have optical Time-of-Flicght (ToF) distance sensors, allowing the vehicle not only to determine it's rectilinear position, but also to measure clearances precisely for manoeuvres such as parallel parking. In addition, a gyroscope has been installed which can measure absolute rotation angles of the robot.
+In addition to the camera for obstacle detection, as many sensors as possible have been installed on the robot to simplify the control algorithms and to avoid estimating data. For example, all four sides of the robot have optical Time-of-Flight (ToF) distance sensors, allowing the vehicle not only to determine it's rectilinear position, but also to measure clearances precisely for manoeuvres such as parallel parking. In addition, a gyroscope has been installed which can measure absolute rotation angles of the robot. The gyro sensor is also used in a proportional controller to keep the robot driving straight when required.
 
 All sensors, except for the camera which is connected via USB, are interfaced via a common I²C bus. To prevent conflicts in between sensors which have the same addresses (the 4 ToF sensors), an I²C-controlled multiplexer is used for connecting the main bus to only one sensor at a time.
 
