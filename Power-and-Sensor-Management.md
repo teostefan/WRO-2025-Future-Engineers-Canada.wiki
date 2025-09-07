@@ -16,7 +16,7 @@ The main controller for the robot is a Raspberry Pi 4B Single Board Computer (SB
 
 The vehicle is powered by a 2Ah lithium-ion battery pack that feeds 7.4V nominal into a 3.4A fixed 5V buck regulator and a variable 2A buck-boost regulator set to approximately 9V. The 5V regulator supplies the Raspberry Pi, while the 9V regulator supplies the driving motor. As the steering servo requires 5V only, the 9V from the motor power supply is stepped down to 5V via a simple LM7805 linear regulator circuit (see Figure 3). Although the 5V could have been supplied from the main 5V regulator, this would have been undesirable as any electrical noise caused by the servomotor could permeate to the Raspberry Pi and cause instabilities. For supplying the sensors which work at 3.3V, the internal regulator on the Raspberry Pi is used.
 
-|![Drivetrain Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/schematic_servo_regulator.png)|
+|![Servo Regulator Schematic](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/schematic_servo_regulator.png)|
 |:--:|
 |*Figure 3: Schematic of the LM7805 5V regulator for the steering servo. Production files for this board can be found in the [`pcb/servo_regulator`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/servo_regulator) directory.*|
 
@@ -48,9 +48,13 @@ In order to reduce the number of external components and keep the wiring relativ
 | SG-5010        | Standard RC PWM-controlled servo for steering. | `GPIO13/PIN33/PWM1` | `software/esc` |
 | KANO Webcam    | Gooseneck USB Camera for computer vision.   | `USB` | `software/cv` |
 
-|![Drivetrain Diagram](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/schematic_main.png)|
+|![Main Board Schematic](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/schematic_main.png)|
 |:--:|
 |*Figure 4: Schematic of the main board. Production files for this board can be found in the [`pcb/main`](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/tree/main/pcb/main) directory.*|
+
+|![Main Board Top View](https://github.com/teostefan/WRO-2025-Future-Engineers-Canada/blob/main/media/pcb_top_view.png)|
+|:--:|
+|*Figure 5: Rendering of the main board custom PCB in KiCAD.*|
 
 ## Bills of Materials
 
